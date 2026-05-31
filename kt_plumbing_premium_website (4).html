@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KT Plumbing | Heating & Air Conditioning Specialists</title>
+<meta name="description" content="KT Plumbing - Plumbing, Heating & Air Conditioning specialists in Cobham. Book trusted engineers for installations, repairs, and diagnostics." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter, sans-serif;}
+body{color:#1a1a1a;background:#f6f8fb;line-height:1.6;}
+a{text-decoration:none;color:inherit;}
+
+/* NAV */
+nav{
+position:fixed;top:0;left:0;width:100%;
+background:white;display:flex;justify-content:space-between;
+align-items:center;padding:14px 28px;
+box-shadow:0 4px 20px rgba(0,0,0,0.08);
+z-index:1000;
+}
+.logo{font-weight:700;font-size:20px;color:#0a66c2;cursor:pointer;}
+nav ul{display:flex;gap:18px;list-style:none;}
+nav ul li{font-weight:500;font-size:14px;cursor:pointer;opacity:0.8;}
+.cta-btn{
+background:#0a66c2;color:white;padding:10px 16px;border-radius:8px;
+font-weight:600;
+}
+
+/* HERO */
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.4)),
+url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') center/cover;
+display:flex;flex-direction:column;justify-content:center;align-items:center;
+text-align:center;color:white;padding:20px;
+}
+.hero h1{font-size:44px;max-width:900px;}
+.hero p{margin-top:14px;font-size:18px;opacity:0.9;max-width:700px;}
+.hero .buttons{margin-top:25px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;}
+.btn{padding:12px 18px;border-radius:8px;font-weight:600;cursor:pointer;}
+.btn-primary{background:#0a66c2;color:white;}
+.btn-outline{border:2px solid white;color:white;}
+
+section{padding:70px 20px;max-width:1100px;margin:auto;}
+h2{text-align:center;margin-bottom:40px;font-size:30px;}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.card{background:white;padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.06);transition:0.3s;}
+.card:hover{transform:translateY(-5px);}
+.card h3{margin-bottom:10px;color:#0a66c2;}
+
+/* AC SECTION */
+.ac{background:#0a66c2;color:white;border-radius:14px;padding:40px;text-align:center;}
+.ac h2{color:white;}
+
+/* FORM */
+form{background:white;padding:25px;border-radius:12px;display:grid;gap:12px;box-shadow:0 6px 20px rgba(0,0,0,0.08);}
+input,select,textarea{padding:10px;border:1px solid #ddd;border-radius:8px;font-size:14px;}
+button{background:#0a66c2;color:white;border:none;padding:12px;border-radius:8px;font-weight:600;cursor:pointer;}
+
+/* FAQ */
+.faq-item{background:white;margin-bottom:10px;padding:15px;border-radius:10px;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,0.05);}
+.faq-answer{display:none;margin-top:8px;color:#555;}
+
+/* FOOTER */
+footer{background:#111;color:white;text-align:center;padding:30px;margin-top:50px;}
+
+@media(max-width:768px){.hero h1{font-size:30px;}nav ul{display:none;}}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo" onclick="toggleAdmin()">KT Plumbing</div>
+<ul>
+<li>Services</li>
+<li>Air Con</li>
+<li>Booking</li>
+<li>FAQ</li>
+</ul>
+<a class="cta-btn" href="#booking">Book Now</a>
+</nav>
+
+<div class="hero">
+<h1>Plumbing, Heating & Air Conditioning Specialists in Cobham</h1>
+<p>F-Gas registered engineers providing reliable installations, repairs & diagnostics with guaranteed workmanship.</p>
+<div class="buttons">
+<a class="btn btn-primary" href="#booking">Book Now</a>
+<a class="btn btn-outline" href="tel:07907810893">Call Now</a>
+</div>
+</div>
+
+<div class="trust">
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card"><h3>Plumbing</h3><p>Repairs, leaks, installs & maintenance.</p></div>
+<div class="card"><h3>Heating</h3><p>Radiators, boilers & system servicing.</p></div>
+<div class="card"><h3>Air Conditioning</h3><p>Installation & servicing of premium AC systems.</p></div>
+<div class="card"><h3>Diagnostics</h3><p>Leak detection & system investigations.</p></div>
+</div>
+</section>
+
+<section class="ac">
+<h2>Air Conditioning Installation</h2>
+<p>High-efficiency split & multi-split systems installed from £1,450. Premium brands, professional fitting, full warranty.</p>
+</section>
+
+<section id="booking">
+<h2>Book a Service</h2>
+<form id="form">
+<input id="name" placeholder="Full Name" required />
+<input id="phone" placeholder="Phone" required />
+<input id="email" placeholder="Email" />
+<select id="service">
+<option>General Plumbing</option>
+<option>Heating Repair</option>
+<option>Air Conditioning Install</option>
+<option>Diagnostics</option>
+<option>Emergency Callout</option>
+</select>
+<input id="date" type="date" />
+<textarea id="details" placeholder="Additional Details"></textarea>
+<button type="submit">Submit Booking via WhatsApp</button>
+</form>
+</section>
+
+<section id="faq">
+<h2>FAQ</h2>
+
+<div class="faq-item" onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+<strong>Do you provide free estimates?</strong>
+<div class="faq-answer">Yes, we provide free estimates for most jobs before work begins.</div>
+</div>
+
+<div class="faq-item" onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+<strong>Are you F-Gas certified?</strong>
+<div class="faq-answer">Yes, we are fully certified for all air conditioning work.</div>
+</div>
+
+<div class="faq-item" onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+<strong>Do you offer warranties?</strong>
+<div class="faq-answer">Yes, all work includes a 6-month workmanship warranty.</div>
+</div>
+
+<div class="faq-item" onclick="this.querySelector('.faq-answer').style.display=this.querySelector('.faq-answer').style.display==='block'?'none':'block'">
+<strong>How fast can you attend?</strong>
+<div class="faq-answer">We aim for same-day or next-day service depending on availability.</div>
+</div>
+
+</section>
+
+<footer>
+<p>KT Plumbing © 2026 | Plumbing, Heating & Air Conditioning Specialists</p>
+</footer>
+
+<script>
+const number="447907810893";
+
+function sendWhatsApp(data){
+const msg=`NEW BOOKING:\nName: ${data.name}\nPhone: ${data.phone}\nEmail: ${data.email}\nService: ${data.service}\nDate: ${data.date}\nDetails: ${data.details}`;
+window.open(`https://wa.me/${number}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+
+const form=document.getElementById('form');
+
+form.addEventListener('submit',function(e){
+e.preventDefault();
+
+const data={
+name:document.getElementById('name').value,
+phone:document.getElementById('phone').value,
+email:document.getElementById('email').value,
+service:document.getElementById('service').value,
+date:document.getElementById('date').value,
+details:document.getElementById('details').value
+};
+
+sendWhatsApp(data);
+form.reset();
+alert('Booking sent via WhatsApp');
+});
+</script>
+
+</body>
+</html>
